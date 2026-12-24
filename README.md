@@ -15,6 +15,12 @@ examine resources while connected, publish and synchronise when a connection is 
   without depending on distant infrastructure.
 - **Function-objects** — small composable programs automate specific cases: upload,
   download, crawling, indexing, RSS/subscription checks, and publication.
+- **Functional objects** — objects communicate by passing messages in the functional
+  paradigm, implemented in C: behaviour is composition of functions, not mutable
+  object state. The name is deliberate, not an oxymoron.
+- **Proof of execution** — a trust concept: compilation and execution themselves prove
+  correctness. Trust comes from the demonstrated, reproducible execution of the
+  functional objects, not from trusting a distant server or authority.
 - **Personal pages** — users can maintain and publish their own pages/resources through
   nearby nodes.
 - **Low-resource hardware** — the design adapts software to available equipment instead
